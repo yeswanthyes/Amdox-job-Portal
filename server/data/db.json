@@ -1,0 +1,105 @@
+{
+  "users": [
+    {
+      "_id": "34275b63ee114704d18bc935",
+      "name": "Zeus",
+      "email": "yesyeswanth232@gmail.com",
+      "password": "$2b$10$v8jh1fuvNFSqAPNJ8CsqYOVSIRIqbanrbjpUkbc7NPsNr1QKHzgt2",
+      "role": "seeker",
+      "phone": "9629881456",
+      "location": "NY",
+      "resume": "1773428322827-643675971.pdf",
+      "skills": [
+        "React",
+        "Node"
+      ],
+      "experience": "",
+      "companyName": "",
+      "companyDescription": "",
+      "companyWebsite": "",
+      "createdAt": "2026-03-13T18:53:50.028Z"
+    },
+    {
+      "_id": "5cc7fca03712210be5368039",
+      "name": "Zeus",
+      "email": "yesyeswanth@gmail.com",
+      "password": "$2b$10$GCX2pL1Q2J683cAcTMFJFeuGSbANvShYsEGFEJk8ffO1uuEqZ3Q.y",
+      "role": "employer",
+      "phone": "",
+      "location": "",
+      "resume": "",
+      "skills": [],
+      "experience": "",
+      "companyName": "",
+      "companyDescription": "",
+      "companyWebsite": "",
+      "createdAt": "2026-03-13T18:54:26.882Z"
+    },
+    {
+      "_id": "6a0448628339e06258ae670e",
+      "name": "John Doe",
+      "email": "john@test.com",
+      "password": "$2b$10$O6WAPEYVf6uGESdE3Z3haeb0elSxLhlkqMbfCUS/Z6LVuW/a6p56q",
+      "role": "seeker",
+      "phone": "",
+      "location": "",
+      "resume": "",
+      "skills": [],
+      "experience": "",
+      "companyName": "",
+      "companyDescription": "",
+      "companyWebsite": "",
+      "createdAt": "2026-03-13T19:33:18.361Z"
+    }
+  ],
+  "jobs": [
+    {
+      "_id": "ce5f2ad331c39b8e3cedc1ca",
+      "employer": "5cc7fca03712210be5368039",
+      "title": "React Developer",
+      "description": "React + Vite ",
+      "qualifications": "Bachelor Ddegree",
+      "responsibilities": "",
+      "location": "NY",
+      "jobType": "Full-time",
+      "salaryMin": 50000,
+      "salaryMax": 80000,
+      "status": "open",
+      "createdAt": "2026-03-13T18:55:51.508Z"
+    },
+    {
+      "_id": "93ad79ce5bdfca1288833fba",
+      "employer": "5cc7fca03712210be5368039",
+      "title": "dddata analyst",
+      "description": "data , graph",
+      "qualifications": "",
+      "responsibilities": "",
+      "location": "NY",
+      "jobType": "Full-time",
+      "salaryMin": "10000",
+      "salaryMax": "20000",
+      "status": "open",
+      "createdAt": "2026-03-13T19:50:59.565Z"
+    }
+  ],
+  "applications": [
+    {
+      "_id": "2068936da937c1dd90a278eb",
+      "job": "ce5f2ad331c39b8e3cedc1ca",
+      "applicant": "34275b63ee114704d18bc935",
+      "employer": "5cc7fca03712210be5368039",
+      "coverLetter": "",
+      "status": "shortlisted",
+      "createdAt": "2026-03-13T18:57:25.178Z"
+    },
+    {
+      "_id": "e5c485561ec2da42210e08df",
+      "job": "93ad79ce5bdfca1288833fba",
+      "applicant": "34275b63ee114704d18bc935",
+      "employer": "5cc7fca03712210be5368039",
+      "coverLetter": "",
+      "status": "shortlisted",
+      "createdAt": "2026-03-13T19:51:43.025Z"
+    }
+  ]
+}
